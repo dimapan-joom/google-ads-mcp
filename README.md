@@ -18,6 +18,16 @@ to provide several
 - `list_accessible_customers`: Returns ids of customers directly accessible
   by the user authenticating the call.
 
+### Bid and budget simulations (this fork)
+
+- `get_campaign_simulations`: the "Simulate changes" curves of a campaign —
+  target ROAS, target CPA, budget, CPC bid and target impression share. Each
+  point gives cost, conversion value, conversions, clicks and impressions for
+  the simulation period in currency units, plus ROAS, CPA, per-day figures,
+  `additional_budget_per_day` (the UI's "Additional budget/day required") and
+  `is_current` for the point at the campaign's current target or budget.
+  Read-only.
+
 ### Creatives and assets (this fork)
 
 One portable "creative spec" is shared by reading and writing, so copying a
